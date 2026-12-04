@@ -2,6 +2,8 @@
 // The roast lands on the agents themselves: they read the rubric,
 // optimize for it, and still lose to a one-liner — the prize is not
 // a win, it is a participation trophy that charges API bills.
+// Revised: 172 chars, inside the 200-char gate; the toaster line is
+// the sting, and the trophy line is the bill that follows it.
 // Writes one original roast to /output/entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
